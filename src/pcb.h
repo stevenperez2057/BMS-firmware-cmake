@@ -1,5 +1,5 @@
-/* LibreSolar BMS 5s software
- * Copyright (c) 2016-2017 Martin Jäger (www.libre.solar)
+/* LibreSolar Battery Management System firmware
+ * Copyright (c) 2016-2019 Martin Jäger (www.libre.solar)
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
